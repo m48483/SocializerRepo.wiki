@@ -2,7 +2,9 @@
 
 공주대학교 공과대학 Striking Arts 동아리 소속
 
-**Kongju National University College of Engineering**, Belongs to a Club **Striking Arts**
+**Kongju National University College of Engineering**
+
+Belongs to a Club **Striking Arts**
 
 ## Team Members
 
