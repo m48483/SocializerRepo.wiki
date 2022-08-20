@@ -2,7 +2,7 @@
 
 ### 📑 Goto [Project info](https://github.com/m48483/SocializerRepo/wiki/PROJECT;-Socializer)
 
-이 프로젝트에 대한 소개와 다운로드 링크가 기재되어 있습니다.
+Socializer 프로젝트에 대한 소개와 다운로드 링크가 기재되어 있습니다.
 
 An introduction of this project and a link to download.
 
