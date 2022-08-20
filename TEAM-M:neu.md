@@ -39,7 +39,3 @@
 🎨 UI Designer
 
 양원준 [ Email : 123@gmail.com, Github : [ywj58](https://github.com/ywj58) ]
-
-## Develope Blog
-
-티스토리 링크
