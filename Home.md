@@ -1,5 +1,5 @@
 Welcome to the SocializerRepo wiki!
 
-Goto Project info
+Goto [Project info](https://github.com/m48483/SocializerRepo/wiki/PROJECT;-Socializer)
 
 Goto Team info
