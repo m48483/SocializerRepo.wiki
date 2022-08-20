@@ -1,0 +1,45 @@
+## TEAM M:neu
+
+공주대학교 공과대학 Striking Arts 동아리 소속
+
+**Kongju National University College of Engineering**, Belongs to a Club **Striking Arts**
+
+## 소속 인원
+
+### PM
+
+📌 System & Story Project Manager
+
+김지현 [ Email : 123@gmail.com, Github : [jjihn](https://github.com/jjihn) ]
+
+📌 Project Schedule & Sound Manager
+
+김민선 [ Email : minseon1018@gmail.com, Github : [LEI-2812](https://github.com/LEI-2812) ]
+
+### Programmer
+
+💾 NPC Relationship & System Programmer
+
+김부자 [ Email : 123@gmail.com, Github : [m48483](https://github.com/m48483) ]
+
+💾 Daily System Programmer
+
+김현빈 [ Email : 123@gmail.com, Github : [horimihorimi](https://github.com/horimihorimi) ]
+
+### Designer
+
+🎨 Background Image Designer
+
+박우영 [ Email : 123@gmail.com, Github : [hor5085](https://github.com/hor5085) ]
+
+🎨 NPC Designer
+
+최희승 [ Email : 123@gmail.com, Github : [Mepalo](https://github.com/Mepalo) ]
+
+🎨 UI Designer
+
+양원준 [ Email : 123@gmail.com, Github : [ywj58](https://github.com/ywj58) ]
+
+## Develope Blog
+
+티스토리 링크
