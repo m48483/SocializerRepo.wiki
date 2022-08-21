@@ -20,7 +20,7 @@ Belongs to a Club **Striking Arts**
 
 ### Programmer
 
-💾 NPC Relationship & System Programmer
+💾 NPC Relationship & Ending System Programmer
 
 김부자 [ Email : 123@gmail.com, Github : [m48483](https://github.com/m48483) ]
 
