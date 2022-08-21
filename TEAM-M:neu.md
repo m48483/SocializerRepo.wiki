@@ -12,7 +12,7 @@ Belongs to a Club **Striking Arts**
 
 📌 System & Story Project Manager
 
-김지현 [ Email : 123@gmail.com, Github : [jjihn](https://github.com/jjihn) ]
+김지현 [ Email : okgae22@gmail.com, Github : [jjihn](https://github.com/jjihn) ]
 
 📌 Project Schedule & Sound Manager
 
@@ -22,17 +22,17 @@ Belongs to a Club **Striking Arts**
 
 💾 Popup & UI System and Savedata Management Programmer
 
-김부자 [ Email : 123@gmail.com, Github : [m48483](https://github.com/m48483) ]
+김부자 [ Email : m48483@naver.com, Github : [m48483](https://github.com/m48483) ]
 
 💾 Daily System & Rapport System Programmer
 
-김현빈 [ Email : 123@gmail.com, Github : [horimihorimi](https://github.com/horimihorimi) ]
+김현빈 [ Email : zzxx4580@gmail.com, Github : [horimihorimi](https://github.com/horimihorimi) ]
 
 ### Designer
 
 🎨 Background Image Designer
 
-박우영 [ Email : 123@gmail.com, Github : [hor5085](https://github.com/hor5085) ]
+박우영 [ Email : hor135624@naver.com, Github : [hor5085](https://github.com/hor5085) ]
 
 🎨 NPC Designer
 
