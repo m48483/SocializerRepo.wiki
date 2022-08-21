@@ -20,11 +20,11 @@ Belongs to a Club **Striking Arts**
 
 ### Programmer
 
-💾 Rapport & Moving Place System Programmer
+💾 Popup & UI System Programmer
 
 김부자 [ Email : 123@gmail.com, Github : [m48483](https://github.com/m48483) ]
 
-💾 Daily System & Story Scenario System Programmer
+💾 Daily System & Rapport System Programmer
 
 김현빈 [ Email : 123@gmail.com, Github : [horimihorimi](https://github.com/horimihorimi) ]
 
