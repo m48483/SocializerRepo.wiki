@@ -20,7 +20,7 @@ Belongs to a Club **Striking Arts**
 
 ### Programmer
 
-💾 Popup & UI System Programmer
+💾 Popup & UI System and Savedata Management Programmer
 
 김부자 [ Email : 123@gmail.com, Github : [m48483](https://github.com/m48483) ]
 
