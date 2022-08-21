@@ -17,5 +17,5 @@ Information of the member of this team and each team member.
 프로젝트 개발 블로그 링크
 
 ### 📑 Folder Structure Map
-<img width="1867" alt="폴더 정리 구조도" src="https://user-images.githubusercontent.com/83898612/185772145-8e402b26-c1b7-4793-8e81-f75f695e6d6c.PNG">
+<img width="1873" alt="폴더 정리 구조도" src="https://user-images.githubusercontent.com/83898612/185772312-b00f483b-78db-4f7a-8137-4db3c1e8dac7.PNG">
 
