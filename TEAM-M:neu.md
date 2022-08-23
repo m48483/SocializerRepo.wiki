@@ -36,8 +36,8 @@ Belongs to a Club **Striking Arts**
 
 🎨 NPC Designer
 
-최희승 [ Email : 123@gmail.com, Github : [Mepalo](https://github.com/Mepalo) ]
+최희승 [ Email : ehdtlsdnqkd@gmail.com, Github : [Mepalo](https://github.com/Mepalo) ]
 
 🎨 UI Designer
 
-양원준 [ Email : 123@gmail.com, Github : [ywj58](https://github.com/ywj58) ]
+양원준 [ Email : aeillou9@naver.com, Github : [ywj58](https://github.com/ywj58) ]
