@@ -14,7 +14,7 @@ Belongs to a Club **Striking Arts**
 
 김지현 [ Email : okgae22@gmail.com, Github : [jjihn](https://github.com/jjihn) ]
 
-📌 Project Schedule & Sound Manager
+📌 Project Schedule Manager & Sound Producer
 
 김민선 [ Email : minseon1018@gmail.com, Github : [LEI-2812](https://github.com/LEI-2812) ]
 
